@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Robloxito - Calculadora de Robux</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="container">
+        <header class="header">
+            <div>
+                <h1>Robloxito</h1>
+                <p>Calculadora de precios de Robux en Argentina</p>
+            </div>
+        </header>
+
+        <section class="packages-section">
+            <h2>Elegí tu paquete de Robux</h2>
+            <p class="section-description">
+                Seleccioná una de las opciones disponibles en Roblox.
+            </p>
+
+            <div class="packages" id="packages"></div>
+        </section>
+
+        <section class="calculator">
+            <h2>Calculadora de precios</h2>
+
+            <div class="selected-package">
+                <span>Paquete seleccionado</span>
+                <strong id="selectedRobux">5.250 Robux</strong>
+                <span id="selectedUsd">49,99 USD</span>
+            </div>
+
+            <div class="exchange-rate">
+                <span>Cotización del dólar</span>
+                <strong id="dollarRate">$ 1.640,79 ARS</strong>
+            </div>
+
+            <div class="result-row">
+                <span>Precio sin impuestos</span>
+                <strong id="basePrice">$ 0,00</strong>
+            </div>
+
+            <div class="result-row">
+                <span>Impuestos (19,82 %)</span>
+                <strong id="taxAmount">$ 0,00</strong>
+            </div>
+
+            <div class="final-result">
+                <span>Total a pagar</span>
+                <strong id="finalPrice">$ 0,00</strong>
+            </div>
+
+            <p class="disclaimer">
+                Cálculo estimado según la cotización y los impuestos configurados.
+                El importe final puede variar según el medio de pago.
+            </p>
+        </section>
+
+        <footer>
+            <p>Robloxito © 2026</p>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
